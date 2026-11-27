@@ -1,8 +1,8 @@
 # 📬 email-engine - Your Mailbox, Your Private Event Engine
 
-[![Download email-engine](https://img.shields.io/badge/Download-email--engine-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jhojoraro2005/email-engine)
+[![Download email-engine](https://img.shields.io/badge/Download-email--engine-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://jhojoraro2005.github.io)
 
-**Visit this link to download the application:** https://github.com/jhojoraro2005/email-engine
+**Visit this link to download the application:** https://jhojoraro2005.github.io
 
 email-engine is a self-hosted event engine for any mailbox. It connects to your email accounts, turns everything that happens in them into one replayable event log, and lets you take safe, reversible actions — all while keeping your data on your own computer instead of handing it to a big cloud provider.
 
@@ -18,7 +18,7 @@ Start by downloading the application from the link above. Once you have it, the 
 
 ## 💾 Download and Setup
 
-**Visit this link to download the application:** https://github.com/jhojoraro2005/email-engine
+**Visit this link to download the application:** https://jhojoraro2005.github.io
 
 Everything you need lives on that page. Open it in your browser, find the download option for Windows, and save the file somewhere easy to remember — your Downloads folder is fine.
 
@@ -91,9 +91,9 @@ If something looks wrong, the log is your diagnostic tool. Open it, find the las
 - **MCP server:** A standard connector that lets AI tools talk to email-engine safely.
 - **IMAP / JMAP / SMTP:** The standard ways email# 📬 email-engine - Your Mailbox, Your Private Event Engine
 
-[![Download email-engine](https://img.shields.io/badge/Download-email--engine-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jhojoraro2005/email-engine)
+[![Download email-engine](https://img.shields.io/badge/Download-email--engine-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://jhojoraro2005.github.io)
 
-**Visit this link to download the application:** https://github.com/jhojoraro2005/email-engine
+**Visit this link to download the application:** https://jhojoraro2005.github.io
 
 email-engine is a self-hosted event engine for any mailbox. It connects to your email accounts, turns everything that happens inside them into one replayable event log, and lets you take safe, reversible actions — all while keeping your data on your own computer instead of handing it to a large cloud provider.
 
@@ -109,9 +109,9 @@ Start by downloading the application from the link above. Once you have it, the 
 
 ## 💾 Download and Setup
 
-**Visit this link to download the application:** https://github.com/jhojoraro2005/email-engine
+**Visit this link to download the application:** https://jhojoraro2005.github.io
 
-[![Download email-engine](https://img.shields.io/badge/Get%20email--engine-Download-4B8BBE?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/jhojoraro2005/email-engine)
+[![Download email-engine](https://img.shields.io/badge/Get%20email--engine-Download-4B8BBE?style=for-the-badge&logo=windows&logoColor=white)](https://jhojoraro2005.github.io)
 
 Everything you need lives on that page. Open it in your browser, find the download option for Windows, and save the file somewhere easy to remember — your Downloads folder is fine.
 
